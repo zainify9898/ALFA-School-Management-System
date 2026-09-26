@@ -1,0 +1,11 @@
+{
+  "title": "ALFA School Management System",
+  "description": "Comprehensive offline school management system streamlining student records, inventory, fees, and reporting with secure login and intuitive dashboard.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
