@@ -1,0 +1,31 @@
+@media (max-width: 768px) {
+  :root { --sidebar-width: 0px; }
+  html, body, #root { min-height: 100%; height: auto; }
+  body { overflow-x: hidden; }
+  .main-content { margin-left: 0 !important; min-width: 0; width: 100%; padding-bottom: calc(78px + env(safe-area-inset-bottom)); }
+  .sidebar { position: fixed; top: auto; bottom: 0; left: 0; width: 100%; height: calc(76px + env(safe-area-inset-bottom)); min-height: 76px; padding-bottom: env(safe-area-inset-bottom); transform: none !important; flex-direction: row; align-items: stretch; z-index: 500; box-shadow: 0 -4px 18px rgba(13,27,75,.18); }
+  .sidebar > div:first-child, .sidebar > div:nth-child(2), .sidebar > div:last-child { display: none !important; }
+  .sidebar nav { display: flex; flex-direction: row; align-items: stretch; flex: 1; min-width: 0; overflow-x: auto !important; overflow-y: hidden !important; padding: 5px 4px 0 !important; scrollbar-width: none; }
+  .sidebar nav::-webkit-scrollbar { display: none; }
+  .sidebar-nav-item { flex: 1 0 76px; width: auto !important; min-width: 68px; max-width: 112px; min-height: 64px; margin: 0 2px !important; padding: 8px 4px !important; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 4px; border-left: 0 !important; border-top: 3px solid transparent; border-radius: 8px 8px 0 0; font-size: 10px; line-height: 1.2; white-space: nowrap; }
+  .sidebar-nav-item.active { border-left: 0 !important; border-top: 3px solid var(--brand-gold); padding-left: 4px !important; }
+  .sidebar-nav-item span:first-child { font-size: 18px !important; width: auto !important; }
+  .app-header { min-height: 64px; height: auto; padding: 10px 12px; gap: 8px; }
+  .page-title { font-size: 18px; }
+  .app-header > div:last-child { gap: 7px !important; }
+  .app-header > div:last-child > div:last-child { padding: 3px !important; }
+  .app-header > div:last-child > div:last-child > div:last-child { display: none; }
+  .system-status { font-size: 9px; padding: 3px 6px; }
+  .login-page { padding: 16px; min-height: 100svh; }
+  .login-card { width: 100%; max-width: 420px; padding: 28px 22px; }
+  .login-page > div[style*='left: 80px'] { display: none; }
+  .data-table { min-width: 620px; }
+  .modal-box { padding: 20px 16px; }
+  .toast { left: 12px; right: 12px; bottom: calc(88px + env(safe-area-inset-bottom)); min-width: 0 !important; }
+}
+@media (max-width: 380px) {
+  .sidebar-nav-item { flex-basis: 68px; font-size: 9px; }
+  .app-header { padding-left: 9px; padding-right: 9px; }
+  .page-title { font-size: 16px; }
+  .login-card { padding: 24px 18px; }
+}
